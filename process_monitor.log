@@ -1,0 +1,110 @@
+---- 2025-11-06 16:06:18 ----
+ 16:06:18 up 53 min,  2 users,  load average: 0.43, 0.30, 0.31
+               total        used        free      shared  buff/cache   available
+Mem:           3.1Gi       1.3Gi       1.3Gi        20Mi       745Mi       1.9Gi
+Swap:          3.0Gi          0B       3.0Gi
+    PID COMMAND         %CPU %MEM
+  11801 ps               100  0.1
+   2698 gnome-shell      7.3 10.6
+   3538 ptyxis           4.1 11.4
+  11777 bash             3.2  0.1
+      1 systemd          0.7  1.2
+
+---- 2025-11-06 16:06:23 ----
+ 16:06:23 up 53 min,  2 users,  load average: 0.51, 0.32, 0.31
+               total        used        free      shared  buff/cache   available
+Mem:           3.1Gi       1.3Gi       1.3Gi        20Mi       745Mi       1.9Gi
+Swap:          3.0Gi          0B       3.0Gi
+    PID COMMAND         %CPU %MEM
+  11837 ps              50.0  0.1
+   2698 gnome-shell      7.3 10.6
+   3538 ptyxis           4.1 11.4
+      1 systemd          0.7  1.2
+  11777 bash             0.3  0.1
+
+---- 2025-11-06 16:06:28 ----
+ 16:06:28 up 53 min,  2 users,  load average: 0.47, 0.31, 0.31
+---- 2025-11-06 16:07:11 ----
+ 16:07:11 up 54 min,  2 users,  load average: 0.24, 0.27, 0.30
+               total        used        free      shared  buff/cache   available
+Mem:           3.1Gi       1.3Gi       1.3Gi        20Mi       745Mi       1.9Gi
+Swap:          3.0Gi          0B       3.0Gi
+    PID COMMAND         %CPU %MEM
+  11991 ps               100  0.1
+  11986 (coredump)      33.3  0.2
+  11960 bash             8.0  0.1
+   2698 gnome-shell      7.3 10.6
+   3538 ptyxis           4.0 11.4
+
+---- 2025-11-06 16:07:16 ----
+ 16:07:16 up 54 min,  2 users,  load average: 0.22, 0.27, 0.29
+               total        used        free      shared  buff/cache   available
+Mem:           3.1Gi       1.3Gi       1.3Gi        20Mi       746Mi       1.9Gi
+Swap:          3.0Gi          0B       3.0Gi
+    PID COMMAND         %CPU %MEM
+  12025 ps              50.0  0.1
+   2698 gnome-shell      7.3 10.6
+   3538 ptyxis           4.0 11.4
+      1 systemd          0.7  1.2
+  11960 bash             0.5  0.1
+
+---- 2025-11-06 16:07:22 ----
+ 16:07:22 up 54 min,  2 users,  load average: 0.20, 0.26, 0.29
+               total        used        free      shared  buff/cache   available
+Mem:           3.1Gi       1.3Gi       1.3Gi        20Mi       746Mi       1.9Gi
+Swap:          3.0Gi          0B       3.0Gi
+    PID COMMAND         %CPU %MEM
+  12056 ps               100  0.1
+   2698 gnome-shell      7.3 10.6
+   3538 ptyxis           4.0 11.4
+      1 systemd          0.7  1.2
+  11960 bash             0.4  0.1
+
+---- 2025-11-06 16:07:27 ----
+ 16:07:27 up 54 min,  2 users,  load average: 0.18, 0.26, 0.29
+               total        used        free      shared  buff/cache   available
+Mem:           3.1Gi       1.3Gi       1.3Gi        20Mi       746Mi       1.9Gi
+Swap:          3.0Gi          0B       3.0Gi
+    PID COMMAND         %CPU %MEM
+  12092 ps               100  0.1
+   2698 gnome-shell      7.3 10.6
+   3538 ptyxis           4.0 11.4
+      1 systemd          0.7  1.2
+  11960 bash             0.3  0.1
+
+---- 2025-11-06 16:07:32 ----
+ 16:07:32 up 54 min,  2 users,  load average: 0.17, 0.25, 0.29
+               total        used        free      shared  buff/cache   available
+Mem:           3.1Gi       1.3Gi       1.3Gi        20Mi       746Mi       1.9Gi
+Swap:          3.0Gi          0B       3.0Gi
+    PID COMMAND         %CPU %MEM
+   2698 gnome-shell      7.3 10.6
+   3538 ptyxis           4.0 11.4
+      1 systemd          0.7  1.2
+  11960 bash             0.3  0.1
+    114 kworker/u8:5-fl  0.2  0.0
+
+---- 2025-11-06 16:07:37 ----
+ 16:07:37 up 55 min,  2 users,  load average: 0.16, 0.25, 0.29
+               total        used        free      shared  buff/cache   available
+Mem:           3.1Gi       1.3Gi       1.3Gi        20Mi       746Mi       1.9Gi
+Swap:          3.0Gi          0B       3.0Gi
+    PID COMMAND         %CPU %MEM
+   2698 gnome-shell      7.3 10.6
+   3538 ptyxis           4.0 11.4
+      1 systemd          0.7  1.2
+  11960 bash             0.3  0.1
+    114 kworker/u8:5-ev  0.2  0.0
+
+---- 2025-11-06 16:07:52 ----
+ 16:07:52 up 55 min,  2 users,  load average: 0.12, 0.24, 0.28
+               total        used        free      shared  buff/cache   available
+Mem:           3.1Gi       1.3Gi       1.3Gi        20Mi       746Mi       1.9Gi
+Swap:          3.0Gi          0B       3.0Gi
+    PID COMMAND         %CPU %MEM
+  12223 ps               200  0.1
+   2698 gnome-shell      7.3 10.6
+  12199 bash             6.4  0.1
+   3538 ptyxis           4.0 11.4
+      1 systemd          0.7  1.2
+
